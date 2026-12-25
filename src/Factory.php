@@ -200,7 +200,7 @@ class Factory {
             $cfg = GetConfig::init();
         }
 
-        // Check for an altername prefix name
+        // Check for an alternate prefix name
         $prefix = (string)$cfg->get('db.factory.prefix');
 
         if (empty($prefix)) {
