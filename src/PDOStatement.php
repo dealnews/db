@@ -87,7 +87,7 @@ class PDOStatement {
                     throw $result;
                 } else {
                     throw new \PDOException(
-                        "Attempted run query $x times and failed",
+                        "Attempted to run query $x times and failed",
                         999,
                         $result
                     );
